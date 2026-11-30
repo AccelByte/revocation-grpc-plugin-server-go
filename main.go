@@ -67,7 +67,7 @@ func main() {
 	logger.Info("starting app server..")
 
 	loggingOptions := []logging.Option{
-		logging.WithLogOnEvents(logging.PayloadSent),
+		logging.WithLogOnEvents(logging.StartCall, logging.FinishCall),
 		logging.WithLevels(logging.DefaultClientCodeToLevel),
 		logging.WithDurationField(logging.DurationToDurationField),
 	}
